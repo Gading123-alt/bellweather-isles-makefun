@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellweather Isles — ring a bell, turn a valley's season</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14202b; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; box-shadow: 0 24px 80px rgba(0,0,0,.65); border-radius: 10px; }
+  canvas { display: block; border-radius: 10px; background: #79b657; }
+  #result { position: absolute; left: -9999px; top: 0; color: #fff; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="result" aria-live="polite"></div>
+</div>
+<script src="src/rng.js"></script>
+<script src="src/data.js"></script>
+<script src="src/worldgen.js"></script>
+<script src="src/state.js"></script>
+<script src="src/seasons.js"></script>
+<script src="src/quests.js"></script>
+<script src="src/vehicle.js"></script>
+<script src="src/player.js"></script>
+<script src="src/particles.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render-terrain.js"></script>
+<script src="src/render-props.js"></script>
+<script src="src/render-landmarks.js"></script>
+<script src="src/render-actors.js"></script>
+<script src="src/render-vehicle.js"></script>
+<script src="src/render-hud.js"></script>
+<script src="src/render-map.js"></script>
+<script src="src/input.js"></script>
+<script src="src/autopilot.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
